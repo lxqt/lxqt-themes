@@ -16,7 +16,6 @@ find_package(lxqt2-build-tools ${LXQTBT_MINIMUM_VERSION} REQUIRED)
 
 include(GNUInstallDirs)
 include(LXQtPreventInSourceBuilds)
-include(LXQtTranslateDesktop)
 include(LXQtConfigVars)
 
 install(DIRECTORY "graphics/" DESTINATION "${LXQT_GRAPHICS_DIR}")
