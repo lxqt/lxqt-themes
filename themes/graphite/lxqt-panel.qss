@@ -199,7 +199,6 @@ VolumePopup > QSlider::add-page:horizontal {
     background: #303030;
     padding: 0 5px;
     margin: 1px;
-    font-size: 11px;
 }
 
 #QuickLaunch {
