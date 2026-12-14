@@ -21,8 +21,6 @@ QToolTip {
 
 Plugin,
 LXQtPanelPlugin {
-    padding: 5px;
-    spacing: 20px;
     qproperty-moveMarkerColor: #ecd000;
 }
 
@@ -39,6 +37,7 @@ LXQtPanelPlugin > QToolButton {
     border-radius: 3px;
     qproperty-iconSize: 24px;
     color: #dedede;
+    margin: 5px;
 }
 
 Plugin > QToolButton:hover,
@@ -160,6 +159,7 @@ VolumePopup > QSlider::add-page:horizontal {
     border-radius: 3px;
     background: #303030;
     color: #dedede;
+    margin: 5px;
 }
 
 #DesktopSwitch QToolButton {
@@ -199,10 +199,11 @@ VolumePopup > QSlider::add-page:horizontal {
     background: #303030;
     padding: 0 5px;
     margin: 1px;
+    font-size: 11px;
 }
 
 #QuickLaunch {
-    margin: 0;
+    margin: 5px;
     border: 1px solid grey;
     border-radius: 5px;
 }
@@ -227,6 +228,7 @@ VolumePopup > QSlider::add-page:horizontal {
 #TaskBar {
     border: 1px solid grey;
     border-radius: 5px;
+    margin: 5px;
 }
 
 #TaskBar QToolButton {
@@ -308,7 +310,7 @@ QCalendarWidget #qt_calendar_navigationbar * {
 QCalendarWidget #qt_calendar_monthbutton,
 QCalendarWidget #qt_calendar_yearbutton {
     margin: 2px;
-    padding: 2px;
+    padding: 0 5px;
 }
 
 QCalendarWidget #qt_calendar_monthbutton:hover,
@@ -349,14 +351,6 @@ QCalendarWidget #qt_calendar_prevmonth:hover {
 
 QCalendarWidget QSpinBox {
     margin: 2px;
-}
-
-/*
- * StatusNotifier
- */
-
-#StatusNotifier QToolButton {
-    padding: 1px;
 }
 
 /*
@@ -650,10 +644,6 @@ LXQtFancyMenuWindow {
  * Mount plugin
  */
 
-#LXQtMountPlugin {
-    margin: 2px;
-}
-
 #LXQtMountPopup {
     background-color: #303030;
     padding: 4px;
@@ -680,15 +670,6 @@ LXQtFancyMenuWindow {
 #LXQtMountPopup #NoDiskLabel {
     margin: 6px;
     color: #cccccc;
-}
-
-/*
- * ShowDesktop
- */
-
-#ShowDesktop > QToolButton:hover {
-    border: 1px solid rgba(0, 0, 0, 50%);
-    background: rgba(255, 255, 255, 20%);
 }
 
 /*
@@ -749,8 +730,7 @@ LXQtFancyMenuWindow {
 }
 
 #WorldClockContent {
-    margin-right: 2px;
-    margin-left: 2px;
+    margin: 5px 2px;
     padding: 2px;
     color: #dedede;
     background: transparent;
@@ -796,13 +776,9 @@ LXQtFancyMenuWindow {
  * CustomCommand Plugin
  */
 
-#Custom {
-    margin: 0;
-}
-
 #Custom:hover {
     background: rgba(255, 255, 255, 10%);
     color: #f9f9f9;
     border: 1px solid transparent;
-    border-radius: 8px;
+    border-radius: 3px;
 }
