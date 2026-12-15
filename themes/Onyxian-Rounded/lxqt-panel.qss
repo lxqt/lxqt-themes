@@ -291,7 +291,7 @@ QMenu {
     border: 1px solid #393939;
     border-radius: 20px;
     margin: 0;
-    padding: 12px 3px;
+    padding: 10px 3px;
     menu-scrollable: 1;
 }
 
@@ -305,8 +305,8 @@ QMenu QToolButton {
     background: #161616;
     border: 1px solid #393939;
     border-radius: 10px;
-    margin: 7px 14px;
-    padding: 7px 0;
+    margin: 5px 10px;
+    padding: 8px 0;
     font-weight: bold;
     min-height: 21px;
     max-height: 21px;
@@ -314,7 +314,7 @@ QMenu QToolButton {
 
 QMenu::separator {
     background: #4c4c4c;
-    margin: 5px 14px;
+    margin: 5px 10px;
     height: 1px;
 }
 
@@ -323,7 +323,7 @@ QMenu::item {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 16px;
-    margin: 5px 14px;
+    margin: 5px 10px;
     padding: 0 5px;
     font-size: 13px;
     min-height: 30px;
@@ -513,7 +513,7 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 6px 16px;
+    margin: 5px 10px;
     padding: 6px 7px;
     min-height: 20px;
     max-height: 20px;
@@ -538,7 +538,7 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 5px 16px;
+    margin: 5px 10px;
     padding: 0 5px;
 }
 
