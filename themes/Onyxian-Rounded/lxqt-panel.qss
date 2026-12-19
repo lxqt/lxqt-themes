@@ -607,7 +607,7 @@ LXQtFancyMenuWindow {
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 17px;
-    margin: 2px 6px;
+    margin: 0 6px;
     padding: 6px 7px;
     selection-color: #ffffff;
     selection-background-color: #5a5a5a;
