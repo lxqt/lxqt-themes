@@ -83,11 +83,12 @@ NotificationActionsButtonsWidget QPushButton,
 NotificationActionsComboWidget QPushButton,
 NotificationActionsComboWidget QComboBox {
     color: #dedede;
+    text-align: center;
     background: #2a2a2a;
     border: 1px solid #393939;
     border-radius: 10px;
     margin: 0 1px;
-    padding: 0 6px;
+    padding: 0 5px;
     min-height: 33px;
     max-height: 33px;
 }
