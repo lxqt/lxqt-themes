@@ -1,0 +1,127 @@
+/* ---------- Popup ---------- */
+Notification {
+    background: #202020;
+    border: 1px solid #393939;
+    border-radius: 20px;
+}
+
+#appLabel {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+QLabel {
+    color: #dedede;
+}
+
+QToolButton {
+    background: #2a2a2a;
+    border: 1px solid #393939;
+    border-radius: 16px;
+    padding: 6px 7px;
+    qproperty-icon: url(/assets/navigation/window-close.svg);
+}
+
+QToolButton:hover {
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+QToolButton:pressed {
+    background: #303030;
+    border: 1px solid #4a4a4a;
+}
+
+/* ---------- Menu ---------- */
+QMenu {
+    color: #dedede;
+    background: #202020;
+    border: 1px solid #393939;
+    border-radius: 20px;
+    margin: 0;
+    padding: 10px 3px;
+    menu-scrollable: 1;
+}
+
+QMenu::icon {
+    background: transparent;
+    padding-left: 12px;
+}
+
+QMenu::separator {
+    background: #4c4c4c;
+    margin: 5px 10px;
+    height: 1px;
+}
+
+QMenu::item {
+    color: #dedede;
+    background: #2a2a2a;
+    border: 1px solid #393939;
+    border-radius: 16px;
+    margin: 5px 10px;
+    padding: 0 5px;
+    font-size: 13px;
+    min-height: 30px;
+    max-height: 30px;
+}
+
+QMenu::item:selected {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+QMenu::item:pressed {
+    color: #dedede;
+    background: #303030;
+    border: 1px solid #4a4a4a;
+}
+
+/* ---------- Actions ---------- */
+NotificationActionsButtonsWidget QPushButton,
+NotificationActionsComboWidget QPushButton,
+NotificationActionsComboWidget QComboBox {
+    color: #dedede;
+    text-align: center;
+    background: #2a2a2a;
+    border: 1px solid #393939;
+    border-radius: 10px;
+    margin: 0 1px;
+    padding: 0 5px;
+    min-height: 33px;
+    max-height: 33px;
+}
+
+NotificationActionsButtonsWidget QPushButton:hover,
+NotificationActionsComboWidget QPushButton:hover,
+NotificationActionsComboWidget QComboBox:hover,
+NotificationActionsComboWidget QComboBox:on {
+    color: #ffffff;
+    background: #3d3d3d;
+    border: 1px solid #7c7c7c;
+}
+
+NotificationActionsButtonsWidget QPushButton:pressed,
+NotificationActionsComboWidget QPushButton:pressed {
+    color: #dedede;
+    background: #303030;
+    border: 1px solid #4a4a4a;
+}
+
+NotificationActionsComboWidget QComboBox::drop-down {
+    background: transparent;
+    subcontrol-position: right center;
+    min-width: 21px;
+    right: 6px;
+}
+
+NotificationActionsComboWidget QComboBox::down-arrow {
+    image: url(/assets/navigation/go-down.svg);
+    width: 12px;
+    height: 12px;
+}
+
+NotificationActionsComboWidget QComboBox::down-arrow:on {
+    top: 3px;
+}
